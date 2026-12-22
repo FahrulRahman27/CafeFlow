@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TripTok | Travel Across The Globe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <a class="logo" href="#">✈ TripTok</a>
+      <button class="login-btn" id="loginBtn">Login</button>
+    </nav>
+
+    <main class="hero-content">
+      <h1>Travel Across The Globe</h1>
+      <p>Discover amazing destinations around the world</p>
+      <form class="search-box" id="searchForm">
+        <input id="searchInput" type="text" placeholder="Search Country or City" aria-label="Search Country or City">
+        <button type="submit">Search</button>
+      </form>
+      <p class="search-message" id="searchMessage" aria-live="polite"></p>
+    </main>
+  </header>
+
+  <section class="destinations" id="destinations">
+    <h2>Featured Destinations</h2>
+    <div class="destination-grid" id="destinationGrid">
+      <article class="destination-card" data-name="singapore">
+        <div class="card-image">
+          <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=900&q=85" alt="Pemandangan kota Singapura">
+          <span class="score">995</span>
+          <span class="stars">★★★★★</span>
+        </div>
+        <div class="card-content">
+          <h3>Singapore</h3>
+          <p>Explore the modern city, beautiful architecture, shopping, and unforgettable attractions.</p>
+          <div class="trip-info"><span>📍 Singapore</span><span>◷ 4 Days</span><span>☾ 3 Nights</span></div>
+        </div>
+      </article>
+
+      <article class="destination-card" data-name="malaysia">
+        <div class="card-image">
+          <img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=900&q=85" alt="Pemandangan Kuala Lumpur Malaysia">
+          <span class="score">785</span>
+          <span class="stars">★★★★★</span>
+        </div>
+        <div class="card-content">
+          <h3>Malaysia</h3>
+          <p>Enjoy vibrant city life, delicious food, cultural heritage, and beautiful destinations.</p>
+          <div class="trip-info"><span>📍 Kuala Lumpur</span><span>◷ 4 Days</span><span>☾ 3 Nights</span></div>
+        </div>
+      </article>
+
+      <article class="destination-card" data-name="hong kong">
+        <div class="card-image">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=85" alt="Pemandangan gedung-gedung Hong Kong">
+          <span class="score">985</span>
+          <span class="stars">★★★★★</span>
+        </div>
+        <div class="card-content">
+          <h3>Hong Kong</h3>
+          <p>Discover iconic skyscrapers, lively streets, scenic harbors, and local cuisine.</p>
+          <div class="trip-info"><span>📍 Hong Kong</span><span>◷ 4 Days</span><span>☾ 3 Nights</span></div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-message" id="emptyMessage" hidden>Destinasi tidak ditemukan. Coba kata kunci lain.</p>
+  </section>
+
+  <footer>© 2026 TripTok. Explore the world with us.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
